@@ -1,0 +1,7 @@
+Name: LOLCAT language
+ID: LOLCATCC
+Author: Hitrom
+Description: Adds LOLCAT to the Cookie Clicker
+ModVersion: 1.0
+GameVersion: *
+Date: 2026-07-01
